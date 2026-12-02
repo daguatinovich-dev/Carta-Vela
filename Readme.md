@@ -1,4 +1,4 @@
-# Carta Secreta con Vela Interactiva 🕯️
+# Carta Secreta con Vela Interactiva
 
 Este es un pequeño detalle interactivo pensado para sorprender a alguien especial. Todo empieza en una habitación completamente a oscuras donde lo único que tienes es una pequeña llama flotando en tu cursor (o bajo tu dedo si lo abres desde el celular). 
 
